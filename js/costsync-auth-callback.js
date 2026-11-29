@@ -75,19 +75,28 @@
       var type        = query.get('type') || hash.get('type') || '';
       var code        = query.get('code');
 
-      // ── Recovery (password reset) keeps the existing code/token deep-link
-      //    path — the app needs the session to set a new password in-app. ──
+      // ── Recovery (password reset) with a PKCE code: works only on the phone
+      //    that requested it. ──
       if (type === 'recovery' && code) {
         showRecovery('code=' + encodeURIComponent(code) + '&type=recovery');
         return;
       }
 
-      // ── token_hash flow — verified client-side with a POST (verifyOtp), so
-      //    GET-only email scanners can't consume the link. Handles BOTH signup
-      //    confirmation AND password recovery (Reset Password template uses
-      //    token_hash + type=recovery). ──
+      // ── Password reset with token_hash: pass the one-time token straight to
+      //    the app, unverified (same as the handoff pages). The app verifies it
+      //    itself. This page never forwards access/refresh tokens. ──
+      if (tokenHash && type === 'recovery') {
+        if (/^[A-Za-z0-9_-]{8,256}$/.test(tokenHash)) {
+          showRecovery('token_hash=' + encodeURIComponent(tokenHash) + '&type=recovery&flow=handoff');
+        } else {
+          showRecoveryExpired();
+        }
+        return;
+      }
+
+      // ── Signup / email confirmation with token_hash: verify here with a POST
+      //    (scanner-safe). Nothing is handed to the app. ──
       if (tokenHash) {
-        var isRecovery = (type === 'recovery');
         try {
           var client = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
             auth: { detectSessionInUrl: false, persistSession: false }
@@ -96,21 +105,10 @@
             token_hash: tokenHash,
             type: type || 'email'
           });
-          if (result.error) {
-            if (isRecovery) showRecoveryExpired();
-            else showAlreadyDone();
-          } else if (isRecovery) {
-            var s = (result.data && result.data.session) || {};
-            showRecovery(
-              'access_token=' + encodeURIComponent(s.access_token || '') +
-              '&refresh_token=' + encodeURIComponent(s.refresh_token || '') +
-              '&type=recovery');
-          } else {
-            showConfirmed();
-          }
+          if (result.error) showAlreadyDone();
+          else showConfirmed();
         } catch (e) {
-          if (isRecovery) showRecoveryExpired();
-          else showAlreadyDone();
+          showAlreadyDone();
         }
         return;
       }
@@ -125,7 +123,8 @@
         return;
       }
 
-      showAlreadyDone();
+      if (type === 'recovery') showRecoveryExpired();
+      else showAlreadyDone();
     }
 
     if (window.supabase) {
