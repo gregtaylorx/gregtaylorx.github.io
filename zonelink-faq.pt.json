@@ -1,0 +1,147 @@
+{
+ "sections": [
+  {
+   "title": "Sobre o ZoneLink",
+   "items": [
+    {
+     "q": "O que é o ZoneLink?",
+     "a": "O ZoneLink é um planejador de sobreposição de fusos horários. Adicione as pessoas ou os lugares com quem você se coordena, e o controle deslizante mostra o horário local de cada fuso lado a lado em uma única faixa rolável: dá para ver de relance quem está dormindo, trabalhando ou acordado a qualquer momento, e arrastar para qualquer ponto do dia para conferir um horário específico."
+    },
+    {
+     "q": "Para quem é o ZoneLink?",
+     "a": "Para quem lida com pessoas ou planos em vários fusos horários: equipes remotas, freelancers com clientes internacionais, relacionamentos a distância e viajantes frequentes que querem saber que horas são em casa (ou no próximo destino) sem fazer contas."
+    },
+    {
+     "q": "Qual a diferença para um relógio mundial comum?",
+     "a": "Um relógio mundial mostra a hora atual de cada cidade. O controle deslizante do ZoneLink mostra um dia inteiro de uma vez, com faixas coloridas de sono/trabalho/acordado para cada fuso, e permite ir a qualquer hora (hoje ou em uma data futura) para ver na hora se um horário funciona para todos. Ele também agrupa fusos em Favoritos com nome que você pode salvar e reabrir."
+    },
+    {
+     "q": "O que é um Favorito?",
+     "a": "Um Favorito é um grupo salvo de fusos, por exemplo \"Equipe de design\" (você, uma designer em Londres e um PM em Singapura) ou \"Família\" (você e seus pais em casa). Salve um Favorito no Início e ele aparece no Histórico; toque nele quando quiser para reabrir o controle deslizante com exatamente esse grupo."
+    },
+    {
+     "q": "Qual a diferença entre Início e Histórico?",
+     "a": "O Início é a bancada de trabalho: escolha fusos, veja o controle deslizante e, se quiser, marque com estrela e salve. O Histórico é onde ficam todos os Favoritos salvos, com os marcados com estrela fixados no topo. Toque e segure qualquer Favorito do Histórico e escolha \"Copiar para o Início\" para torná-lo sua tela Início editável ao vivo; as edições nos dois lugares ficam sincronizadas."
+    }
+   ]
+  },
+  {
+   "title": "Usando o controle deslizante",
+   "items": [
+    {
+     "q": "Como confiro um horário específico, como 15h no meu fuso?",
+     "a": "Arraste em qualquer ponto da faixa para ir até esse momento: o horário local de cada fuso é atualizado ao vivo enquanto você arrasta. Arraste perto de uma das bordas e ela continua rolando sozinha, mais rápido quanto mais perto da borda, para você alcançar horas fora da tela sem deslizar várias vezes."
+    },
+    {
+     "q": "O que significam as cores da faixa?",
+     "a": "A linha de cada fuso é dividida em faixas pelo horário local do dia (normalmente sono, trabalho e acordado fora do expediente), para você ver de relance se um horário proposto cai no expediente de alguém ou no meio da noite."
+    },
+    {
+     "q": "O que fazem os controles 12h / 24h / 2d / 4d?",
+     "a": "Eles ajustam a janela de tempo visível na faixa: 12 ou 24 horas para ver os detalhes de um dia, ou 2d/4d para ver vários dias de uma vez e planejar com mais antecedência."
+    },
+    {
+     "q": "Quantos fusos posso adicionar?",
+     "a": "Contas gratuitas podem adicionar até 5 fusos na bancada do Início. O ZoneLink Pro remove esse limite: adicione quantos precisar."
+    },
+    {
+     "q": "O ZoneLink lida com o horário de verão automaticamente?",
+     "a": "Sim. Os fusos são identificadores de fuso horário IANA, então as mudanças de horário de verão são tratadas automaticamente. O ZoneLink também mostra um aviso nas duas semanas antes de qualquer fuso do seu Favorito mudar os relógios, para que um horário que funciona hoje não deixe de funcionar sem você perceber."
+    }
+   ]
+  },
+  {
+   "title": "Melhores horários para se reunir",
+   "items": [
+    {
+     "q": "O que é \"Melhores horários para se reunir\"?",
+     "a": "Uma lista em ordem, logo abaixo do controle deslizante, com as próximas janelas mais próximas em que a maioria das pessoas do seu Favorito está acordada e trabalhando, para você não precisar percorrer a faixa sozinho. Janelas fora do horário de trabalho de alguém também aparecem (desde que ninguém esteja dormindo), marcadas com um ícone de relógio."
+    },
+    {
+     "q": "Posso compartilhar um bom horário com as pessoas com quem me coordeno?",
+     "a": "Sim. Toque em Compartilhar na lista de melhores horários para gerar um cartão com imagem mostrando a melhor janela no horário local de cada pessoa, pronto para enviar por mensagem ou e-mail. É grátis em todas as contas, não é um recurso Pro."
+    }
+   ]
+  },
+  {
+   "title": "Acompanhamento de jet lag",
+   "items": [
+    {
+     "q": "O que é o acompanhamento de jet lag?",
+     "a": "Um pequeno indicador no seu próprio fuso (\"Eu\") mostrando mais ou menos quantos dias faltam para você se adaptar depois de mudar de fuso, com base no fuso que você acabou de deixar e no fuso em que está agora. É grátis em todas as contas."
+    },
+    {
+     "q": "Como o ZoneLink sabe que cheguei a um lugar novo?",
+     "a": "Ele compara a configuração de fuso horário do seu celular a cada vez que você abre o app com a da última vez. Não usa localização nem GPS, apenas o fuso que o dispositivo já informa. Desative quando quiser em Perfil → Viagens."
+    },
+    {
+     "q": "Posso definir manualmente?",
+     "a": "Sim. Perfil → \"Definir o jet lag manualmente\", ou toque no selo de Jet lag na sua linha Eu; funciona com ou sem a detecção automática ativada."
+    }
+   ]
+  },
+  {
+   "title": "Widgets da tela inicial",
+   "items": [
+    {
+     "q": "Existe um widget para a tela inicial?",
+     "a": "Sim, no Android e no iOS. O widget Relógio de fusos mostra o horário local ao vivo de cada fuso de um Favorito direto na tela inicial, sem abrir o app. Ele é grátis, sem precisar comprar o Pro. No Android: toque e segure a tela inicial → Widgets → ZoneLink para adicioná-lo e use o ícone de engrenagem para escolher qual Favorito ele mostra. No iOS: toque e segure a tela inicial → toque em + no canto → busque ZoneLink → adicione. No iOS 17 ou posterior, toque e segure o widget → Editar widget para escolher o Favorito; em versões anteriores do iOS ele mostra seu primeiro Favorito."
+    },
+    {
+     "q": "O que é o widget Melhor horário?",
+     "a": "Um widget do ZoneLink Pro que mostra o próximo horário em que todos de um Favorito estão livres, com contagem regressiva ao vivo. Escolha para cada widget Horário de trabalho (todos trabalhando) ou Horas acordados (ninguém dormindo) e qual Favorito ele mostra. Funciona por 7 dias sem abrir o app. Disponível no Android e no iPhone com iOS 17 ou posterior. No Android: toque e segure a tela inicial → Widgets → ZoneLink → Melhor horário. No iPhone: toque e segure a tela inicial → toque em + → busque ZoneLink → Melhor horário; depois toque e segure o widget → Editar widget para escolher o Favorito e o modo."
+    },
+    {
+     "q": "Por que meu widget parou de atualizar?",
+     "a": "Abra o app de novo e veja o Favorito vinculado ao widget; isso envia dados atualizados para o widget."
+    }
+   ]
+  },
+  {
+   "title": "Preços e compras",
+   "items": [
+    {
+     "q": "O ZoneLink é grátis?",
+     "a": "Sim, para sempre. O controle deslizante, até 5 fusos, os avisos de horário de verão, a lista ordenada de melhores horários, o cartão de sobreposição para compartilhar e o widget Relógio de fusos são grátis para sempre, sem teste obrigatório e sem anúncios. Contas novas também ganham 14 dias de acesso Pro completo (mais 2 dias de carência) para testar tudo sem limites antes de decidir."
+    },
+    {
+     "q": "O que acontece quando meu teste termina?",
+     "a": "Sua conta passa para o plano gratuito permanente: nada fica bloqueado. Os fusos no Início ficam limitados a 5, e salvar um Favorito com nome no Histórico exige o Pro; tudo o que você salvou antes do fim do teste continua funcionando. Assine quando quiser pelas opções Restaurar/Assinar da tela de compra."
+    },
+    {
+     "q": "O que o ZoneLink Pro acrescenta?",
+     "a": "Fusos ilimitados no Início e Favoritos salvos ilimitados no Histórico. O Pro é uma compra única vitalícia: sem assinatura, sem cobrança recorrente."
+    },
+    {
+     "q": "O ZoneLink Pro é uma assinatura?",
+     "a": "Não. A versão vitalícia é uma única compra, e pronto. Sem cobrança recorrente, nada para cancelar."
+    },
+    {
+     "q": "Como restauro minha compra depois de reinstalar ou trocar de dispositivo?",
+     "a": "Acesse Perfil → Restaurar compras, ou use o link Restaurar na tela de assinatura. Isso vincula de novo sua compra Pro à sua conta."
+    }
+   ]
+  },
+  {
+   "title": "Privacidade e dados",
+   "items": [
+    {
+     "q": "Quais dados o ZoneLink armazena?",
+     "a": "Seu e-mail, os Favoritos e fusos que você cria (nomes, fusos horários, cores) e, se você usa o acompanhamento de jet lag, os dois fusos e a data envolvidos. Nenhum dado de localização é coletado: o acompanhamento de jet lag só lê a configuração de fuso horário do dispositivo, nunca o GPS."
+    },
+    {
+     "q": "Onde meus dados ficam armazenados?",
+     "a": "Com segurança no Supabase (PostgreSQL), hospedado na infraestrutura da AWS. Os Favoritos também são sincronizados com seu dispositivo para uso offline e voltam a sincronizar quando você fica online."
+    },
+    {
+     "q": "Como peço a exclusão dos meus dados?",
+     "a": "Acesse Perfil → Excluir conta, ou escreva diretamente para privacy@headfirstservices.com. Excluiremos sua conta e todos os dados associados em até 7 dias."
+    },
+    {
+     "q": "O ZoneLink compartilha dados com o VisaStay ou outros apps do Outbound Suite?",
+     "a": "Não. Cada app do Outbound Suite tem seu próprio sistema de contas e seu próprio banco de dados. Nada é compartilhado entre o ZoneLink e o VisaStay, a menos que um futuro recurso entre apps peça sua permissão explicitamente antes."
+    }
+   ]
+  }
+ ]
+}

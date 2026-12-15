@@ -1,0 +1,147 @@
+{
+ "sections": [
+  {
+   "title": "Über ZoneLink",
+   "items": [
+    {
+     "q": "Was ist ZoneLink?",
+     "a": "ZoneLink ist ein Planer für Zeitzonen-Überschneidungen. Füge die Personen oder Orte hinzu, mit denen du dich abstimmst, und der Schieberegler zeigt die Ortszeit jeder Zone nebeneinander auf einem einzigen scrollbaren Band. So siehst du auf einen Blick, wer gerade schläft, arbeitet oder wach ist, und kannst zu jedem Zeitpunkt des Tages ziehen, um eine bestimmte Uhrzeit zu prüfen."
+    },
+    {
+     "q": "Für wen ist ZoneLink gedacht?",
+     "a": "Für alle, die Menschen oder Pläne über Zeitzonen hinweg koordinieren: Remote-Teams, Freelancer mit internationalen Kunden, Fernbeziehungen und Vielreisende, die wissen wollen, wie spät es zu Hause (oder am nächsten Ziel) ist, ohne selbst zu rechnen."
+    },
+    {
+     "q": "Was ist anders als bei einer normalen Weltuhr?",
+     "a": "Eine Weltuhr zeigt die aktuelle Uhrzeit pro Stadt. Der ZoneLink-Schieberegler zeigt einen ganzen Tag auf einmal, farblich nach Schlaf-, Arbeits- und Wachzeiten für jede Zone unterteilt, und lässt dich zu jeder Stunde springen (heute oder an einem späteren Datum), um sofort zu sehen, ob ein Termin für alle passt. Außerdem fasst er Zonen in benannten Favoriten zusammen, die du speichern und wieder öffnen kannst."
+    },
+    {
+     "q": "Was ist ein Favorit?",
+     "a": "Ein Favorit ist eine gespeicherte Gruppe von Zonen, z. B. „Designteam“ (du, eine Designerin in London, ein PM in Singapur) oder „Familie“ (du und deine Eltern zu Hause). Speichere einen Favoriten auf der Startseite, dann erscheint er im Verlauf; tippe ihn jederzeit an, um den Schieberegler für genau diese Gruppe wieder zu öffnen."
+    },
+    {
+     "q": "Was ist der Unterschied zwischen Startseite und Verlauf?",
+     "a": "Die Startseite ist die Arbeitsfläche: Zonen auswählen, den Schieberegler ansehen und optional mit Stern markieren und speichern. Im Verlauf liegen alle gespeicherten Favoriten, die mit Stern markierten oben angeheftet. Halte einen Favoriten im Verlauf gedrückt und wähle „Auf die Startseite kopieren“, um ihn zu deiner live bearbeitbaren Startseite zu machen; Änderungen an beiden Stellen bleiben synchron."
+    }
+   ]
+  },
+  {
+   "title": "Den Schieberegler verwenden",
+   "items": [
+    {
+     "q": "Wie prüfe ich eine bestimmte Uhrzeit, etwa 15 Uhr bei mir?",
+     "a": "Zieh an einer beliebigen Stelle des Bands zu diesem Zeitpunkt; die Ortszeit jeder Zone aktualisiert sich live beim Ziehen. Ziehst du in die Nähe eines Rands, scrollt das Band von selbst weiter, umso schneller, je näher du am Rand bist, sodass du Stunden außerhalb des Bildschirms ohne wiederholtes Wischen erreichst."
+    },
+    {
+     "q": "Was bedeuten die Farben auf dem Band?",
+     "a": "Die Zeile jeder Zone ist nach Tageszeit eingefärbt, typischerweise Schlaf, Arbeit und wach, aber nicht im Dienst. So erkennst du auf einen Blick, ob ein vorgeschlagener Termin in den Arbeitstag einer Person fällt oder mitten in ihre Nacht."
+    },
+    {
+     "q": "Was bewirken die Schalter 12h / 24h / 2d / 4d?",
+     "a": "Sie ändern den sichtbaren Zeitraum des Bands: 12 oder 24 Stunden für die Details eines Tages oder 2d/4d, um mehrere Tage auf einmal zu sehen und weiter vorauszuplanen."
+    },
+    {
+     "q": "Wie viele Zonen kann ich hinzufügen?",
+     "a": "Mit einem kostenlosen Konto kannst du bis zu 5 Zonen auf der Arbeitsfläche der Startseite hinzufügen. ZoneLink Pro hebt diese Grenze auf: Füge so viele hinzu, wie du brauchst."
+    },
+    {
+     "q": "Berücksichtigt ZoneLink die Zeitumstellung automatisch?",
+     "a": "Ja. Zonen sind IANA-Zeitzonenkennungen, daher werden Zeitumstellungen automatisch berücksichtigt. ZoneLink zeigt außerdem in den zwei Wochen vor einer Zeitumstellung in einer Zone deines Favoriten einen Hinweis an, damit ein Termin, der heute passt, nach der Umstellung nicht unbemerkt nicht mehr passt."
+    }
+   ]
+  },
+  {
+   "title": "Beste Zeiten für ein Treffen",
+   "items": [
+    {
+     "q": "Was sind die „Besten Zeiten für ein Treffen“?",
+     "a": "Eine sortierte Liste direkt unter dem Schieberegler mit den nächsten Zeitfenstern, in denen die meisten Personen deines Favoriten wach sind und arbeiten, damit du das Band nicht selbst absuchen musst. Fenster außerhalb der regulären Arbeitszeit einzelner Personen werden ebenfalls angezeigt (solange niemand schläft), aber mit einem Uhrsymbol gekennzeichnet."
+    },
+    {
+     "q": "Kann ich eine gute Zeit mit den anderen teilen?",
+     "a": "Ja. Tippe in der Liste der besten Zeiten auf „Teilen“, um eine Bildkarte zu erzeugen, die das beste Zeitfenster in der Ortszeit jeder Person zeigt, bereit für eine Nachricht oder E-Mail. Das ist für jedes Konto kostenlos, keine Pro-Funktion."
+    }
+   ]
+  },
+  {
+   "title": "Jetlag-Verfolgung",
+   "items": [
+    {
+     "q": "Was ist die Jetlag-Verfolgung?",
+     "a": "Ein kleiner Hinweis an deiner eigenen („Ich“-)Zone, der ungefähr zeigt, wie viele Tage du nach einem Zeitzonenwechsel noch zur Anpassung brauchst, basierend auf der Zone, die du gerade verlassen hast, und der, in der du jetzt bist. Das ist für jedes Konto kostenlos."
+    },
+    {
+     "q": "Woher weiß ZoneLink, dass ich woanders gelandet bin?",
+     "a": "Es vergleicht bei jedem Öffnen der App die Zeitzoneneinstellung deines Handys mit der vom letzten Mal. Es werden keine Standort- oder GPS-Daten verwendet, nur die Zone, die dein Gerät ohnehin meldet. Du kannst das jederzeit unter Profil → Reisen ausschalten."
+    },
+    {
+     "q": "Kann ich das manuell festlegen?",
+     "a": "Ja. Profil → „Jetlag manuell festlegen“, oder tippe auf das Jetlag-Abzeichen in deiner Ich-Zeile; das funktioniert unabhängig davon, ob die automatische Erkennung aktiviert ist."
+    }
+   ]
+  },
+  {
+   "title": "Widgets für den Startbildschirm",
+   "items": [
+    {
+     "q": "Gibt es ein Widget für den Startbildschirm?",
+     "a": "Ja, auf Android und iOS. Das Widget „Zonenuhr“ zeigt die Live-Ortszeit jeder Zone eines Favoriten direkt auf deinem Startbildschirm, ohne die App zu öffnen. Es ist kostenlos, kein Pro-Kauf nötig. Auf Android: Startbildschirm gedrückt halten → Widgets → ZoneLink, um es hinzuzufügen, dann mit dem Zahnradsymbol den angezeigten Favoriten auswählen. Auf iOS: Startbildschirm gedrückt halten → + in der Ecke tippen → nach ZoneLink suchen → hinzufügen. Ab iOS 17 das Widget gedrückt halten → „Widget bearbeiten“, um seinen Favoriten zu wählen; auf älteren iOS-Versionen zeigt es deinen ersten Favoriten."
+    },
+    {
+     "q": "Was ist das Widget „Beste Zeit“?",
+     "a": "Ein ZoneLink-Pro-Widget, das die nächste Zeit anzeigt, zu der alle in einem Favoriten frei sind, mit Live-Countdown. Wähle pro Widget Arbeitszeit (alle arbeiten) oder Wachzeit (niemand schläft) und welchen Favoriten es zeigt. Es funktioniert 7 Tage, ohne die App zu öffnen. Verfügbar auf Android und auf dem iPhone ab iOS 17. Auf Android: Startbildschirm gedrückt halten → Widgets → ZoneLink → Beste Zeit. Auf dem iPhone: Startbildschirm gedrückt halten → + tippen → nach ZoneLink suchen → Beste Zeit, dann das Widget gedrückt halten → „Widget bearbeiten“, um Favorit und Modus zu wählen."
+    },
+    {
+     "q": "Warum aktualisiert sich mein Widget nicht mehr?",
+     "a": "Öffne die App erneut und sieh dir den Favoriten an, an den das Widget gebunden ist; dadurch erhält das Widget frische Daten."
+    }
+   ]
+  },
+  {
+   "title": "Preise und Käufe",
+   "items": [
+    {
+     "q": "Ist ZoneLink kostenlos?",
+     "a": "Ja, dauerhaft. Der Schieberegler, bis zu 5 Zonen, Hinweise zur Zeitumstellung, die sortierte Liste der besten Zeiten, die teilbare Überschneidungskarte und das Widget „Zonenuhr“ sind für immer kostenlos, ohne Testphase und ohne Werbung. Neue Konten erhalten außerdem 14 Tage vollen Pro-Zugang (plus 2 Tage Kulanzzeit), um alles unbegrenzt auszuprobieren, bevor du dich entscheidest."
+    },
+    {
+     "q": "Was passiert, wenn meine Testphase endet?",
+     "a": "Dein Konto wechselt in den dauerhaft kostenlosen Plan; nichts wird gesperrt. Auf der Startseite sind dann bis zu 5 Zonen möglich, und das Speichern eines benannten Favoriten im Verlauf erfordert Pro; alles, was du vor dem Ende der Testphase gespeichert hast, funktioniert weiter. Upgrade jederzeit über die Optionen Wiederherstellen/Upgrade auf dem Kaufbildschirm."
+    },
+    {
+     "q": "Was bietet ZoneLink Pro zusätzlich?",
+     "a": "Unbegrenzte Zonen auf der Startseite und unbegrenzt gespeicherte Favoriten im Verlauf. Pro ist ein einmaliger Kauf auf Lebenszeit: kein Abo, keine wiederkehrenden Kosten."
+    },
+    {
+     "q": "Ist ZoneLink Pro ein Abo?",
+     "a": "Nein. Die Lebenszeit-Version ist ein einziger Einmalkauf, sonst nichts. Keine wiederkehrenden Kosten, nichts zu kündigen."
+    },
+    {
+     "q": "Wie stelle ich meinen Kauf nach einer Neuinstallation oder einem Gerätewechsel wieder her?",
+     "a": "Gehe zu Profil → Käufe wiederherstellen oder nutze den Link „Wiederherstellen“ auf dem Upgrade-Bildschirm. Damit wird dein bestehender Pro-Kauf wieder mit deinem Konto verknüpft."
+    }
+   ]
+  },
+  {
+   "title": "Datenschutz und Daten",
+   "items": [
+    {
+     "q": "Welche Daten speichert ZoneLink?",
+     "a": "Deine E-Mail-Adresse, die von dir erstellten Favoriten und Zonen (Namen, Zeitzonen, Farben) und, falls du die Jetlag-Verfolgung nutzt, die beiden betroffenen Zeitzonen und das Datum. Es werden keine Standortdaten erhoben; die Jetlag-Verfolgung liest nur die Zeitzoneneinstellung deines Geräts, nie GPS."
+    },
+    {
+     "q": "Wo werden meine Daten gespeichert?",
+     "a": "Sicher bei Supabase (PostgreSQL), gehostet auf AWS-Infrastruktur. Favoriten werden außerdem für die Offline-Nutzung auf dein Gerät synchronisiert und wieder abgeglichen, sobald du online bist."
+    },
+    {
+     "q": "Wie beantrage ich die Löschung meiner Daten?",
+     "a": "Gehe zu Profil → Konto löschen oder schreib direkt an privacy@headfirstservices.com. Wir löschen dein Konto und alle zugehörigen Daten innerhalb von 7 Tagen."
+    },
+    {
+     "q": "Teilt ZoneLink Daten mit VisaStay oder anderen Apps der Outbound Suite?",
+     "a": "Nein. Jede App der Outbound Suite hat ein eigenes Kontosystem und eine eigene Datenbank. Zwischen ZoneLink und VisaStay wird nichts geteilt, es sei denn, eine künftige App-übergreifende Funktion fragt dich vorher ausdrücklich um Erlaubnis."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "sections": [
+  {
+   "title": "À propos de ZoneLink",
+   "items": [
+    {
+     "q": "Qu'est-ce que ZoneLink ?",
+     "a": "ZoneLink est un planificateur de chevauchement de fuseaux horaires. Ajoutez les personnes ou les lieux avec lesquels vous vous coordonnez : le curseur affiche l'heure locale de chaque fuseau côte à côte sur un seul ruban défilant. Vous voyez d'un coup d'œil qui dort, travaille ou est éveillé à tout moment, et vous pouvez faire glisser jusqu'à n'importe quel moment de la journée pour vérifier une heure précise."
+    },
+    {
+     "q": "À qui s’adresse ZoneLink ?",
+     "a": "À tous ceux qui jonglent avec des personnes ou des projets sur plusieurs fuseaux : équipes à distance, freelances avec des clients à l'étranger, couples à distance et grands voyageurs qui veulent savoir quelle heure il est chez eux (ou à leur prochaine destination) sans faire le calcul."
+    },
+    {
+     "q": "En quoi est-ce différent d'une simple horloge mondiale ?",
+     "a": "Une horloge mondiale affiche l'heure actuelle de chaque ville. Le curseur de ZoneLink affiche une journée entière d'un coup, avec des bandes de couleur sommeil/travail/éveil pour chaque fuseau, et vous permet de vous déplacer à n'importe quelle heure (aujourd'hui ou à une date future) pour voir instantanément si un créneau convient à tous. Il regroupe aussi les fuseaux en Favoris nommés que vous pouvez enregistrer et rouvrir."
+    },
+    {
+     "q": "Qu'est-ce qu'un Favori ?",
+     "a": "Un Favori est un groupe de fuseaux enregistré, par exemple « Équipe design » (vous, une designer à Londres, un chef de produit à Singapour) ou « Famille » (vous et vos parents restés au pays). Enregistrez un Favori depuis l'Accueil et il apparaît dans l'Historique ; touchez-le à tout moment pour rouvrir le curseur avec exactement ce groupe."
+    },
+    {
+     "q": "Quelle différence entre l'Accueil et l'Historique ?",
+     "a": "L'Accueil est le plan de travail : choisissez des fuseaux, consultez le curseur, puis marquez d'une étoile et enregistrez si vous le souhaitez. L'Historique rassemble tous les Favoris enregistrés, ceux marqués d'une étoile épinglés en haut. Appuyez longuement sur un Favori de l'Historique et choisissez « Copier vers l'Accueil » pour en faire votre Accueil modifiable en direct ; les modifications restent synchronisées des deux côtés."
+    }
+   ]
+  },
+  {
+   "title": "Utiliser le curseur",
+   "items": [
+    {
+     "q": "Comment vérifier une heure précise, comme 15 h chez moi ?",
+     "a": "Faites glisser n'importe où sur le ruban pour aller à ce moment : l'heure locale de chaque fuseau se met à jour en direct pendant que vous glissez. Près d'un bord, le défilement continue tout seul, d'autant plus vite que vous êtes près du bord, pour atteindre les heures hors écran sans balayer plusieurs fois."
+    },
+    {
+     "q": "Que signifient les couleurs du ruban ?",
+     "a": "La ligne de chaque fuseau est découpée en bandes selon l'heure locale (généralement sommeil, travail et éveil hors travail), pour voir d'un coup d'œil si un créneau proposé tombe pendant la journée de travail de quelqu'un ou au milieu de sa nuit."
+    },
+    {
+     "q": "À quoi servent les commandes 12h / 24h / 2d / 4d ?",
+     "a": "Elles règlent la période visible sur le ruban : 12 ou 24 heures pour le détail d'une journée, ou 2d/4d pour voir plusieurs jours à la fois et planifier plus loin."
+    },
+    {
+     "q": "Combien de fuseaux puis-je ajouter ?",
+     "a": "Les comptes gratuits peuvent ajouter jusqu'à 5 fuseaux sur le plan de travail de l'Accueil. ZoneLink Pro supprime cette limite : ajoutez-en autant que nécessaire."
+    },
+    {
+     "q": "ZoneLink gère-t-il automatiquement le changement d'heure ?",
+     "a": "Oui. Les fuseaux sont des identifiants IANA, donc les changements d'heure sont gérés automatiquement. ZoneLink affiche aussi une bannière pendant les deux semaines qui précèdent un changement d'heure dans l'un des fuseaux de votre Favori, pour qu'un créneau qui convient aujourd'hui ne cesse pas de convenir sans que vous le remarquiez."
+    }
+   ]
+  },
+  {
+   "title": "Meilleurs moments pour se réunir",
+   "items": [
+    {
+     "q": "Que sont les « Meilleurs moments pour se réunir » ?",
+     "a": "Une liste classée, juste sous le curseur, des prochains créneaux où le plus de personnes de votre Favori sont éveillées et au travail, pour ne pas avoir à parcourir le ruban vous-même. Les créneaux en dehors des heures de travail de quelqu'un sont aussi affichés (tant que personne ne dort), signalés par une icône d'horloge."
+    },
+    {
+     "q": "Puis-je partager un bon créneau avec les personnes concernées ?",
+     "a": "Oui. Touchez Partager dans la liste des meilleurs moments pour générer une carte illustrée qui affiche le meilleur créneau dans l'heure locale de chacun, prête à envoyer par message ou e-mail. C'est gratuit pour tous les comptes, pas une fonction Pro."
+    }
+   ]
+  },
+  {
+   "title": "Suivi du décalage horaire",
+   "items": [
+    {
+     "q": "Qu'est-ce que le suivi du décalage horaire ?",
+     "a": "Un petit indicateur sur votre propre fuseau (« Moi ») qui montre à peu près combien de jours il vous reste pour vous adapter après un changement de fuseau, selon le fuseau que vous venez de quitter et celui où vous êtes. C'est gratuit pour tous les comptes."
+    },
+    {
+     "q": "Comment ZoneLink sait-il que je suis arrivé quelque part ?",
+     "a": "Il compare le réglage de fuseau horaire de votre téléphone à chaque ouverture de l'app avec celui de la fois précédente. Aucune donnée de localisation ni GPS n'est utilisée, seulement le fuseau que votre appareil indique déjà. Désactivez-le à tout moment dans Profil → Voyages."
+    },
+    {
+     "q": "Puis-je le régler manuellement ?",
+     "a": "Oui. Profil → « Définir le décalage horaire manuellement », ou touchez le badge Décalage horaire sur votre ligne Moi ; cela fonctionne que la détection automatique soit activée ou non."
+    }
+   ]
+  },
+  {
+   "title": "Widgets d'écran d'accueil",
+   "items": [
+    {
+     "q": "Existe-t-il un widget pour l'écran d'accueil ?",
+     "a": "Oui, sur Android et iOS. Le widget Horloge des fuseaux affiche l'heure locale en direct de chaque fuseau d'un Favori directement sur votre écran d'accueil, sans ouvrir l'app. Il est gratuit, sans achat Pro. Sur Android : appuyez longuement sur l'écran d'accueil → Widgets → ZoneLink pour l'ajouter, puis utilisez son icône d'engrenage pour choisir le Favori affiché. Sur iOS : maintenez le doigt sur l'écran d'accueil → touchez + dans le coin → recherchez ZoneLink → ajoutez-le. Sous iOS 17 ou version ultérieure, maintenez le doigt sur le widget → Modifier le widget pour choisir son Favori ; sur les versions plus anciennes, il affiche votre premier Favori."
+    },
+    {
+     "q": "Qu'est-ce que le widget Meilleur moment ?",
+     "a": "Un widget ZoneLink Pro qui affiche le prochain moment où tout le monde dans un Favori est libre, avec un compte à rebours en direct. Choisissez pour chaque widget Heures de travail (tout le monde travaille) ou Heures d'éveil (personne ne dort), ainsi que le Favori affiché. Il fonctionne 7 jours sans ouvrir l'app. Disponible sur Android, et sur iPhone sous iOS 17 ou version ultérieure. Sur Android : appuyez longuement sur l'écran d'accueil → Widgets → ZoneLink → Meilleur moment. Sur iPhone : maintenez le doigt sur l'écran d'accueil → touchez + → recherchez ZoneLink → Meilleur moment, puis maintenez le doigt sur le widget → Modifier le widget pour choisir le Favori et le mode."
+    },
+    {
+     "q": "Pourquoi mon widget ne se met-il plus à jour ?",
+     "a": "Rouvrez l'app et affichez le Favori associé au widget : cela lui envoie des données à jour."
+    }
+   ]
+  },
+  {
+   "title": "Tarifs et achats",
+   "items": [
+    {
+     "q": "ZoneLink est-il gratuit ?",
+     "a": "Oui, pour toujours. Le curseur, jusqu'à 5 fuseaux, les alertes de changement d'heure, la liste classée des meilleurs moments, la carte de chevauchement à partager et le widget Horloge des fuseaux sont gratuits pour toujours, sans essai obligatoire et sans publicité. Les nouveaux comptes bénéficient aussi de 14 jours d'accès Pro complet (plus 2 jours de grâce) pour tout essayer sans limite avant de décider."
+    },
+    {
+     "q": "Que se passe-t-il à la fin de mon essai ?",
+     "a": "Votre compte passe au forfait gratuit permanent : rien n'est bloqué. Les fuseaux de l'Accueil sont limités à 5 et l'enregistrement d'un Favori nommé dans l'Historique nécessite Pro ; tout ce que vous avez enregistré avant la fin de l'essai continue de fonctionner. Passez à Pro quand vous voulez depuis les options Restaurer/Passer à Pro de l'écran d'achat."
+    },
+    {
+     "q": "Qu'apporte ZoneLink Pro ?",
+     "a": "Des fuseaux illimités sur l'Accueil et des Favoris enregistrés illimités dans l'Historique. Pro est un achat unique à vie : pas d'abonnement, aucun prélèvement récurrent."
+    },
+    {
+     "q": "ZoneLink Pro est-il un abonnement ?",
+     "a": "Non. La version à vie est un achat unique, point final. Aucun prélèvement récurrent, rien à résilier."
+    },
+    {
+     "q": "Comment restaurer mon achat après une réinstallation ou un changement d’appareil ?",
+     "a": "Allez dans Profil → Restaurer les achats, ou utilisez le lien Restaurer de l'écran d'achat. Votre achat Pro est ainsi rattaché à nouveau à votre compte."
+    }
+   ]
+  },
+  {
+   "title": "Confidentialité et données",
+   "items": [
+    {
+     "q": "Quelles données ZoneLink conserve-t-il ?",
+     "a": "Votre adresse e-mail, les Favoris et fuseaux que vous créez (noms, fuseaux horaires, couleurs) et, si vous utilisez le suivi du décalage horaire, les deux fuseaux et la date concernés. Aucune donnée de localisation n'est collectée : le suivi du décalage horaire lit uniquement le réglage de fuseau horaire de l'appareil, jamais le GPS."
+    },
+    {
+     "q": "Où mes données sont-elles stockées ?",
+     "a": "En toute sécurité sur Supabase (PostgreSQL), hébergé sur l'infrastructure AWS. Les Favoris sont aussi synchronisés sur votre appareil pour une utilisation hors ligne et se resynchronisent une fois en ligne."
+    },
+    {
+     "q": "Comment demander la suppression de mes données ?",
+     "a": "Allez dans Profil → Supprimer le compte, ou écrivez directement à privacy@headfirstservices.com. Nous supprimerons votre compte et toutes les données associées sous 7 jours."
+    },
+    {
+     "q": "ZoneLink partage-t-il des données avec VisaStay ou d'autres apps d'Outbound Suite ?",
+     "a": "Non. Chaque app d'Outbound Suite a son propre système de comptes et sa propre base de données. Rien n'est partagé entre ZoneLink et VisaStay, sauf si une future fonction inter-apps vous demande d'abord votre autorisation explicite."
+    }
+   ]
+  }
+ ]
+}
