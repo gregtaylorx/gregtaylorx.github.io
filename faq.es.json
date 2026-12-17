@@ -1,0 +1,268 @@
+{
+  "version": 7,
+  "sections": [
+    {
+      "title": "Sobre VisaStay",
+      "items": [
+        {
+          "q": "¿Qué es VisaStay?",
+          "a": "VisaStay es una app para controlar la duración de tus visados y avisarte antes de quedarte de más, pensada para viajeros, expatriados y nómadas digitales. Indica tu pasaporte y tu destino, y VisaStay calcula exactamente cuántos días puedes quedarte legalmente, hace la cuenta atrás en tiempo real y te avisa antes de que te pases."
+        },
+        {
+          "q": "¿Qué pasaportes admite VisaStay?",
+          "a": "Más de 32 nacionalidades de pasaporte, entre ellas Estados Unidos, Reino Unido, Canadá, Australia, Alemania, Francia, India y la mayor parte de la UE. ¿No ves tu pasaporte? Toca «¿No ves tu pasaporte? Solicítalo» en la pantalla de inicio de sesión o de configuración."
+        },
+        {
+          "q": "¿Qué países y destinos puedo seguir?",
+          "a": "157 destinos en Europa, Asia, Oriente Medio, África y América, incluidos todos los países Schengen, Reino Unido, Estados Unidos, Japón, Tailandia, Indonesia (Bali), México y los Emiratos Árabes Unidos."
+        },
+        {
+          "q": "¿VisaStay es solo para nómadas digitales?",
+          "a": "No: cualquiera que viaje al extranjero puede usarla. Está pensada para viajeros frecuentes, turistas de larga estancia, expatriados, trabajadores en remoto y nómadas digitales por igual."
+        },
+        {
+          "q": "¿Qué tan precisa es la información de visados?",
+          "a": "Las normas de visado se investigan en fuentes oficiales de gobiernos y embajadas y se actualizan con regularidad. Pueden cambiar sin aviso, así que verifícalas siempre con la embajada o el consulado oficial antes de viajar: VisaStay es una ayuda para planificar, no una garantía legal."
+        }
+      ]
+    },
+    {
+      "title": "Normas de visado y requisitos de entrada",
+      "items": [
+        {
+          "q": "¿Necesito visado para visitar Europa o el espacio Schengen?",
+          "a": "La mayoría de los titulares de pasaportes de fuera de la UE, incluidos los de Estados Unidos, Reino Unido, Canadá y Australia, pueden entrar sin visado en el espacio Schengen para estancias cortas, con un máximo de 90 días en cualquier periodo móvil de 180 días sumando todos los países Schengen. La calculadora Schengen integrada en VisaStay lo controla automáticamente para que nunca pierdas la cuenta."
+        },
+        {
+          "q": "¿Necesito visado para Tailandia, Bali, México o Japón?",
+          "a": "Depende de tu pasaporte, y las normas cambian a menudo. Abre VisaStay, elige tu pasaporte y el destino, y verás el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y tu estancia máxima."
+        },
+        {
+          "q": "¿Qué diferencia hay entre sin visado, visado a la llegada, eVisa, ETA y visado obligatorio?",
+          "a": "Exento de visado: no necesitas visado ni registro previo, solo tu pasaporte.\n\nVisado a la llegada: no hace falta visado previo, pero pagas y recibes un sello o una etiqueta en la frontera.\n\nETA (Autorización Electrónica de Viaje): no es un visado, pero te registras en línea antes de viajar; es rápida, barata y válida para varios viajes durante 1 o 2 años.\n\neVisa: un visado completo que se solicita y aprueba en línea antes de volar.\n\nVisado obligatorio: se solicita en persona en una embajada o consulado antes de viajar."
+        },
+        {
+          "q": "¿Qué es una ETA y qué países la exigen?",
+          "a": "Una Autorización Electrónica de Viaje (ETA) es una aprobación previa al viaje vinculada electrónicamente a tu pasaporte: sin sello ni etiqueta, solo un registro en una base de datos. Entre los países que usan ETA están Australia (ETA/eVisitor), Canadá (eTA), Reino Unido (UK ETA), Israel (ETA) y Nueva Zelanda (NZeTA). VisaStay te avisa cuando tu destino la exige."
+        },
+        {
+          "q": "¿A qué países puedo viajar sin visado con mi pasaporte?",
+          "a": "Depende de los acuerdos de exención de visado vigentes de tu pasaporte, que cambian de vez en cuando. Indica tu pasaporte una vez al empezar y VisaStay te muestra el tipo de entrada y la duración de estancia actualizados para los 157 destinos, sin tener que buscar país por país."
+        }
+      ]
+    },
+    {
+      "title": "Regla Schengen 90/180",
+      "items": [
+        {
+          "q": "¿Qué es la regla Schengen 90/180?",
+          "a": "La mayoría de los titulares de pasaportes de fuera de la UE tienen un límite de 90 días en cualquier periodo móvil de 180 días sumando todos los países Schengen, no por país. La calculadora Schengen de VisaStay lleva tu total acumulado y te avisa cuando te acercas al límite o lo superas."
+        },
+        {
+          "q": "¿A qué pasaportes se aplica la regla Schengen?",
+          "a": "A la mayoría de los pasaportes de fuera de la UE/EEE. Los titulares de pasaportes de la UE, del EEE y de Suiza no están sujetos al límite 90/180. VisaStay aplica la regla automáticamente según el país de tu pasaporte."
+        },
+        {
+          "q": "¿Cómo funciona la calculadora Schengen de VisaStay?",
+          "a": "Suma cada día que has pasado en cualquier país Schengen dentro de una ventana móvil de 180 días, en todos tus viajes, y te avisa antes de superar el límite de 90 días. Sin contar a mano ni hojas de cálculo."
+        }
+      ]
+    },
+    {
+      "title": "Nómadas digitales y estancias largas",
+      "items": [
+        {
+          "q": "¿Cómo evitan los nómadas digitales quedarse más tiempo del permitido?",
+          "a": "Registra cada viaje en VisaStay y deja que la cuenta atrás haga los cálculos. Activa avisos push y por correo antes de que caduque tu visado, tu ETA o tu ventana Schengen, y antes de cruzar el umbral de residencia fiscal de 183 días."
+        },
+        {
+          "q": "¿Qué es un «visa run» y VisaStay ayuda a planificarlo?",
+          "a": "Un «visa run» es un viaje corto para salir de un país y volver a entrar con el fin de reiniciar o ampliar tu estancia permitida. VisaStay te muestra exactamente los días que te quedan para que sepas cuándo hace falta y te permite planificar el viaje de regreso con antelación."
+        },
+        {
+          "q": "¿Qué es la regla de residencia fiscal de 183 días?",
+          "a": "183 días es un umbral habitual que muchos países usan para determinar la residencia fiscal, aunque las normas varían según el país. La vista Historial → Año fiscal de VisaStay lleva los días pasados en cada país y señala un posible incumplimiento. Es solo orientación general, no asesoramiento fiscal: consulta a un asesor fiscal cualificado para tu caso."
+        }
+      ]
+    },
+    {
+      "title": "Suscripción y precios",
+      "items": [
+        {
+          "q": "¿Qué es VisaStay Pro?",
+          "a": "Pro desbloquea viajes ilimitados (activos y planificados), avisos automáticos de exceso Schengen, notificaciones por correo, historial de viajes completo, desglose de residencia fiscal y exportación a CSV. Consulta la comparación completa en la pantalla de mejora."
+        },
+        {
+          "q": "¿Cuánto cuesta Pro?",
+          "a": "Mensual: 5,99 $/mes\nAnual: 39,99 $/año (ahorra un 44 %)\nPase Fundador: 89,99 $ en un único pago, acceso de por vida con futuras actualizaciones incluidas."
+        },
+        {
+          "q": "¿Qué es el Pase Fundador?",
+          "a": "Una compra única para tener acceso Pro de por vida, sin suscripción recurrente nunca. Disponible por tiempo limitado."
+        },
+        {
+          "q": "¿Hay una prueba gratuita?",
+          "a": "Sí. Los usuarios nuevos tienen una prueba Pro de 14 días sin tarjeta de crédito: se ofrece automáticamente la primera vez que pruebas una función Pro, o puedes iniciarla desde la pantalla de mejora."
+        },
+        {
+          "q": "¿Cómo restauro una compra después de reinstalar?",
+          "a": "Ve a Perfil → Restaurar compras. Así se vuelve a vincular tu compra con tu cuenta."
+        },
+        {
+          "q": "¿Cómo cancelo mi suscripción?",
+          "a": "Las suscripciones se gestionan en la tienda de apps de tu dispositivo. Abre los ajustes de cuenta o de suscripciones y cancélala desde ahí. VisaStay no puede cancelar suscripciones directamente."
+        }
+      ]
+    },
+    {
+      "title": "Privacidad y datos",
+      "items": [
+        {
+          "q": "¿Qué datos guarda VisaStay?",
+          "a": "Tu dirección de correo, el país de tu pasaporte y los viajes que añades. No se recoge ningún dato de ubicación. No se venden datos a terceros."
+        },
+        {
+          "q": "¿Dónde se guardan mis datos?",
+          "a": "De forma segura en Supabase (PostgreSQL), alojado en Estados Unidos sobre la infraestructura de AWS."
+        },
+        {
+          "q": "¿Cómo solicito que se borren mis datos?",
+          "a": "Ve a Perfil → Eliminar cuenta, o escribe directamente a privacy@headfirstservices.com. Eliminaremos tu cuenta y todos los datos asociados en un plazo de 7 días."
+        }
+      ]
+    },
+    {
+      "title": "Combinaciones de visado por pasaporte",
+      "items": [
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Australia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Australia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá y Nueva Zelanda. Abre VisaStay, elige Australia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Austria cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Austria en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Austria como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Bélgica cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Bélgica en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Bélgica como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Brasil cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Brasil en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Brasil como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Canadá cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Canadá en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Australia y Nueva Zelanda. Abre VisaStay, elige Canadá como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de China cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de China en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige China como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Francia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Francia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Francia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Alemania cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Alemania en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Alemania como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de India cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de India en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige India como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Indonesia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Indonesia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Indonesia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Italia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Italia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Italia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Japón cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Japón en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Japón como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Malasia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Malasia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Malasia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de México cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de México en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige México como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Países Bajos cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Países Bajos en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Países Bajos como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Nueva Zelanda cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Nueva Zelanda en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá y Australia. Abre VisaStay, elige Nueva Zelanda como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Noruega cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Noruega en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Noruega como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Filipinas cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Filipinas en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Filipinas como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Polonia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Polonia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Polonia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Portugal cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Portugal en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Portugal como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Singapur cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Singapur en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Singapur como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Sudáfrica cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Sudáfrica en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Sudáfrica como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Corea del Sur cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Corea del Sur en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Corea del Sur como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de España cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de España en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige España como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Suecia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Suecia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Suecia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Suiza cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Suiza en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Suiza como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Tailandia cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Tailandia en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Tailandia como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Tanzania cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Tanzania en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Tanzania como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Emiratos Árabes Unidos cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Emiratos Árabes Unidos en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Emiratos Árabes Unidos como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Reino Unido cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Reino Unido en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Reino Unido como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Estados Unidos cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Estados Unidos en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Vietnam, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Estados Unidos como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        },
+        {
+          "q": "¿Qué combinaciones de pasaporte y visado de Vietnam cubrís?",
+          "a": "VisaStay cubre a los titulares de pasaporte de Vietnam en los 157 destinos admitidos, incluidas las combinaciones más buscadas: Tailandia, Indonesia, Filipinas, Malasia, Singapur, Japón, Corea del Sur, India, Sri Lanka, Camboya, Emiratos Árabes Unidos, Turquía, Georgia, Portugal, España, Francia, Italia, Grecia, Alemania, Países Bajos, Reino Unido, Croacia, Albania, Chequia, Marruecos, Sudáfrica, Kenia, México, Costa Rica, Panamá, Colombia, Brasil, Argentina, Perú, Estados Unidos, Canadá, Australia y Nueva Zelanda. Abre VisaStay, elige Vietnam como pasaporte y selecciona cualquier destino para ver el tipo de entrada exacto (sin visado, visado a la llegada, eVisa, ETA o visado obligatorio) y la estancia máxima."
+        }
+      ]
+    }
+  ]
+}

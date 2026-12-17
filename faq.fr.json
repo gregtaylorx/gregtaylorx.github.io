@@ -1,0 +1,268 @@
+{
+  "version": 7,
+  "sections": [
+    {
+      "title": "À propos de VisaStay",
+      "items": [
+        {
+          "q": "Qu'est-ce que VisaStay ?",
+          "a": "VisaStay est une application qui suit la durée de vos visas et vous alerte avant un dépassement de séjour, conçue pour les voyageurs, les expatriés et les nomades numériques. Indiquez votre passeport et votre destination : VisaStay calcule précisément combien de jours vous pouvez rester légalement, affiche un compte à rebours en temps réel et vous prévient avant tout dépassement."
+        },
+        {
+          "q": "Quels passeports VisaStay prend-il en charge ?",
+          "a": "Plus de 32 nationalités, dont les États-Unis, le Royaume-Uni, le Canada, l'Australie, l'Allemagne, la France, l'Inde et la plupart des pays de l'UE. Votre passeport n'y est pas ? Touchez « Votre passeport n'y est pas ? Demandez-le » sur l'écran de connexion ou de configuration."
+        },
+        {
+          "q": "Quels pays et destinations puis-je suivre ?",
+          "a": "157 destinations en Europe, en Asie, au Moyen-Orient, en Afrique et dans les Amériques — dont tous les pays Schengen, le Royaume-Uni, les États-Unis, le Japon, la Thaïlande, l'Indonésie (Bali), le Mexique et les Émirats arabes unis."
+        },
+        {
+          "q": "VisaStay est-il réservé aux nomades numériques ?",
+          "a": "Non — toute personne qui voyage à l'étranger peut l'utiliser. Il est conçu aussi bien pour les voyageurs fréquents que pour les touristes en long séjour, les expatriés, les télétravailleurs et les nomades numériques."
+        },
+        {
+          "q": "Les informations sur les visas sont-elles fiables ?",
+          "a": "Les règles de visa sont établies à partir de sources officielles (gouvernements, ambassades) et mises à jour régulièrement. Elles peuvent changer sans préavis : vérifiez toujours auprès de l'ambassade ou du consulat avant de partir. VisaStay est une aide à la planification, pas une garantie juridique."
+        }
+      ]
+    },
+    {
+      "title": "Règles de visa et conditions d'entrée",
+      "items": [
+        {
+          "q": "Ai-je besoin d'un visa pour l'Europe ou l'espace Schengen ?",
+          "a": "La plupart des titulaires de passeports hors UE — notamment américains, britanniques, canadiens et australiens — peuvent entrer sans visa dans l'espace Schengen pour de courts séjours, dans la limite de 90 jours sur toute période glissante de 180 jours, tous pays Schengen confondus. Le calculateur Schengen de VisaStay fait le suivi automatiquement pour que vous ne perdiez jamais le compte."
+        },
+        {
+          "q": "Ai-je besoin d'un visa pour la Thaïlande, Bali, le Mexique ou le Japon ?",
+          "a": "Cela dépend de votre passeport, et les règles changent souvent. Ouvrez VisaStay, choisissez votre passeport et la destination : vous verrez le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelle différence entre sans visa, visa à l'arrivée, eVisa, ETA et visa obligatoire ?",
+          "a": "Exempté de visa — ni visa ni enregistrement préalable, seulement votre passeport.\n\nVisa à l'arrivée — pas de visa à l'avance, mais vous payez et recevez un tampon ou une vignette à la frontière.\n\nETA (autorisation électronique de voyage) — pas un visa, mais une inscription en ligne avant le départ ; rapide, peu coûteuse, valable pour plusieurs voyages pendant 1 à 2 ans.\n\neVisa — un vrai visa demandé et accordé en ligne avant le vol.\n\nVisa obligatoire — demande à faire en personne auprès d'une ambassade ou d'un consulat avant le départ."
+        },
+        {
+          "q": "Qu'est-ce qu'une ETA et quels pays l'exigent ?",
+          "a": "Une autorisation électronique de voyage (ETA) est une approbation préalable liée électroniquement à votre passeport — pas de tampon ni de vignette, juste une inscription dans une base de données. Les pays qui utilisent une ETA incluent l'Australie (ETA/eVisitor), le Canada (AVE/eTA), le Royaume-Uni (UK ETA), Israël (ETA) et la Nouvelle-Zélande (NZeTA). VisaStay vous signale quand votre destination en exige une."
+        },
+        {
+          "q": "Dans quels pays puis-je aller sans visa avec mon passeport ?",
+          "a": "Cela dépend des accords d'exemption de visa actuels de votre passeport, qui évoluent régulièrement. Indiquez votre passeport une fois lors de la configuration et VisaStay affiche le type d'entrée et la durée de séjour à jour pour les 157 destinations — inutile de chercher pays par pays."
+        }
+      ]
+    },
+    {
+      "title": "Règle Schengen 90/180",
+      "items": [
+        {
+          "q": "Qu'est-ce que la règle Schengen 90/180 ?",
+          "a": "La plupart des titulaires de passeports hors UE sont limités à 90 jours sur toute période glissante de 180 jours, tous pays Schengen confondus — et non par pays. Le calculateur Schengen de VisaStay suit votre total et vous prévient à l'approche ou en cas de dépassement de la limite."
+        },
+        {
+          "q": "À quels passeports s'applique la règle Schengen ?",
+          "a": "À la plupart des passeports hors UE/EEE. Les titulaires de passeports de l'UE, de l'EEE et de la Suisse ne sont pas soumis à la limite 90/180. VisaStay applique la règle automatiquement selon le pays de votre passeport."
+        },
+        {
+          "q": "Comment fonctionne le calculateur Schengen de VisaStay ?",
+          "a": "Il additionne chaque jour passé dans un pays Schengen sur une période glissante de 180 jours — tous voyages confondus — et vous alerte avant de dépasser la limite de 90 jours. Aucun calcul manuel ni tableur."
+        }
+      ]
+    },
+    {
+      "title": "Nomades numériques et longs séjours",
+      "items": [
+        {
+          "q": "Comment les nomades numériques évitent-ils de dépasser la durée de leur visa ?",
+          "a": "Enregistrez chaque voyage dans VisaStay et laissez le compte à rebours faire les calculs. Activez des alertes push et par e-mail avant l'expiration de votre visa, de votre ETA ou de votre fenêtre Schengen, et avant de franchir le seuil de résidence fiscale de 183 jours."
+        },
+        {
+          "q": "Qu'est-ce qu'un « visa run » et VisaStay aide-t-il à le planifier ?",
+          "a": "Un « visa run » est un court voyage pour sortir d'un pays et y revenir afin de réinitialiser ou prolonger la durée de séjour autorisée. VisaStay indique précisément les jours restants pour savoir quand il devient nécessaire, et permet de planifier le retour à l'avance."
+        },
+        {
+          "q": "Qu'est-ce que la règle de résidence fiscale des 183 jours ?",
+          "a": "183 jours est un seuil courant utilisé par de nombreux pays pour déterminer la résidence fiscale, même si les règles varient. La vue Historique → Année fiscale de VisaStay suit les jours passés par pays et signale un dépassement possible. Il s'agit d'une information générale, pas d'un conseil fiscal — consultez un fiscaliste qualifié pour votre situation."
+        }
+      ]
+    },
+    {
+      "title": "Abonnement et tarifs",
+      "items": [
+        {
+          "q": "Qu'est-ce que VisaStay Pro ?",
+          "a": "Pro débloque les voyages illimités (en cours et prévus), les alertes automatiques de dépassement Schengen, les notifications par e-mail, l'historique complet des voyages, le détail de la résidence fiscale et l'export CSV. Voir la comparaison complète sur l'écran de mise à niveau."
+        },
+        {
+          "q": "Combien coûte Pro ?",
+          "a": "Mensuel : 5,99 $/mois\nAnnuel : 39,99 $/an (économisez 44 %)\nPass Fondateur : 89,99 $ en paiement unique, accès à vie avec les futures mises à jour."
+        },
+        {
+          "q": "Qu'est-ce que le Pass Fondateur ?",
+          "a": "Un achat unique pour un accès Pro à vie — jamais d'abonnement récurrent. Disponible pour une durée limitée."
+        },
+        {
+          "q": "Y a-t-il un essai gratuit ?",
+          "a": "Oui. Les nouveaux utilisateurs bénéficient d'un essai Pro de 14 jours, sans carte bancaire — proposé automatiquement la première fois que vous essayez une fonction Pro, ou à lancer depuis l'écran de mise à niveau."
+        },
+        {
+          "q": "Comment restaurer un achat après une réinstallation ?",
+          "a": "Allez dans Profil → Restaurer les achats. Votre achat est alors de nouveau associé à votre compte."
+        },
+        {
+          "q": "Comment résilier mon abonnement ?",
+          "a": "Les abonnements sont gérés par la boutique d'applications de votre appareil. Ouvrez les réglages de compte ou d'abonnements et résiliez depuis là. VisaStay ne peut pas résilier un abonnement directement."
+        }
+      ]
+    },
+    {
+      "title": "Confidentialité et données",
+      "items": [
+        {
+          "q": "Quelles données VisaStay conserve-t-il ?",
+          "a": "Votre adresse e-mail, le pays de votre passeport et les voyages que vous ajoutez. Aucune donnée de localisation n'est collectée. Aucune donnée n'est vendue à des tiers."
+        },
+        {
+          "q": "Où mes données sont-elles stockées ?",
+          "a": "En toute sécurité sur Supabase (PostgreSQL), hébergé aux États-Unis sur l'infrastructure AWS."
+        },
+        {
+          "q": "Comment demander la suppression de mes données ?",
+          "a": "Allez dans Profil → Supprimer le compte, ou écrivez directement à privacy@headfirstservices.com. Nous supprimerons votre compte et toutes les données associées sous 7 jours."
+        }
+      ]
+    },
+    {
+      "title": "Combinaisons de visa par passeport",
+      "items": [
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Australie ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Australie pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Australie comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Autriche ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Autriche pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Autriche comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Belgique ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Belgique pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Belgique comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Brésil ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Brésil pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Brésil comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Canada ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Canada pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Canada comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Chine ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Chine pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Chine comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport France ?",
+          "a": "VisaStay couvre les titulaires d'un passeport France pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez France comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Allemagne ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Allemagne pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Allemagne comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Inde ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Inde pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Inde comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Indonésie ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Indonésie pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Indonésie comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Italie ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Italie pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Italie comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Japon ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Japon pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Japon comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Malaisie ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Malaisie pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Malaisie comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Mexique ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Mexique pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Mexique comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Pays-Bas ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Pays-Bas pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Pays-Bas comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Nouvelle-Zélande ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Nouvelle-Zélande pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada et Australie. Ouvrez VisaStay, choisissez Nouvelle-Zélande comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Norvège ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Norvège pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Norvège comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Philippines ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Philippines pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Philippines comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Pologne ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Pologne pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Pologne comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Portugal ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Portugal pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Portugal comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Singapour ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Singapour pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Singapour comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Afrique du Sud ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Afrique du Sud pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Afrique du Sud comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Corée du Sud ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Corée du Sud pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Corée du Sud comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Espagne ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Espagne pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Espagne comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Suède ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Suède pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Suède comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Suisse ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Suisse pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Suisse comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Thaïlande ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Thaïlande pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Thaïlande comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Tanzanie ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Tanzanie pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Tanzanie comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Émirats arabes unis ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Émirats arabes unis pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Émirats arabes unis comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Royaume-Uni ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Royaume-Uni pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Royaume-Uni comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport États-Unis ?",
+          "a": "VisaStay couvre les titulaires d'un passeport États-Unis pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Viêt Nam, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez États-Unis comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        },
+        {
+          "q": "Quelles combinaisons passeport/visa couvrez-vous pour le passeport Viêt Nam ?",
+          "a": "VisaStay couvre les titulaires d'un passeport Viêt Nam pour les 157 destinations prises en charge, dont les combinaisons les plus recherchées : Thaïlande, Indonésie, Philippines, Malaisie, Singapour, Japon, Corée du Sud, Inde, Sri Lanka, Cambodge, Émirats arabes unis, Turquie, Géorgie, Portugal, Espagne, France, Italie, Grèce, Allemagne, Pays-Bas, Royaume-Uni, Croatie, Albanie, Tchéquie, Maroc, Afrique du Sud, Kenya, Mexique, Costa Rica, Panama, Colombie, Brésil, Argentine, Pérou, États-Unis, Canada, Australie et Nouvelle-Zélande. Ouvrez VisaStay, choisissez Viêt Nam comme passeport et sélectionnez une destination pour voir le type d'entrée exact (sans visa, visa à l'arrivée, eVisa, ETA ou visa obligatoire) et la durée de séjour maximale."
+        }
+      ]
+    }
+  ]
+}

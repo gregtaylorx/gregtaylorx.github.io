@@ -1,0 +1,268 @@
+{
+  "version": 7,
+  "sections": [
+    {
+      "title": "Über VisaStay",
+      "items": [
+        {
+          "q": "Was ist VisaStay?",
+          "a": "VisaStay ist eine App, die die Dauer deiner Visa verfolgt und dich vor dem Überziehen warnt – für Reisende, Expats und digitale Nomaden. Gib deinen Reisepass und dein Reiseziel ein, und VisaStay berechnet genau, wie viele Tage du legal bleiben darfst, zählt in Echtzeit herunter und warnt dich, bevor du zu lange bleibst."
+        },
+        {
+          "q": "Welche Reisepässe unterstützt VisaStay?",
+          "a": "Über 32 Nationalitäten, darunter USA, Vereinigtes Königreich, Kanada, Australien, Deutschland, Frankreich, Indien und die meisten EU-Länder. Dein Pass fehlt? Tippe auf dem Anmelde- oder Einrichtungsbildschirm auf „Dein Pass fehlt? Anfragen“."
+        },
+        {
+          "q": "Welche Länder und Reiseziele kann ich verfolgen?",
+          "a": "157 Reiseziele in Europa, Asien, dem Nahen Osten, Afrika und Amerika – darunter alle Schengen-Länder, Vereinigtes Königreich, USA, Japan, Thailand, Indonesien (Bali), Mexiko und die Vereinigten Arabischen Emirate."
+        },
+        {
+          "q": "Ist VisaStay nur für digitale Nomaden?",
+          "a": "Nein – jeder, der international reist, kann die App nutzen. Sie ist für Vielreisende, Langzeittouristen, Expats, Remote-Arbeitende und digitale Nomaden gleichermaßen gedacht."
+        },
+        {
+          "q": "Wie genau sind die Visainformationen?",
+          "a": "Die Visaregeln stammen aus offiziellen Quellen von Regierungen und Botschaften und werden regelmäßig aktualisiert. Sie können sich ohne Vorankündigung ändern – prüfe sie vor der Reise immer bei der Botschaft oder dem Konsulat. VisaStay ist eine Planungshilfe, keine rechtliche Garantie."
+        }
+      ]
+    },
+    {
+      "title": "Visaregeln und Einreisebestimmungen",
+      "items": [
+        {
+          "q": "Brauche ich ein Visum für Europa oder den Schengen-Raum?",
+          "a": "Die meisten Inhaber von Nicht-EU-Pässen – darunter Bürger der USA, des Vereinigten Königreichs, Kanadas und Australiens – dürfen für Kurzaufenthalte visumfrei in den Schengen-Raum einreisen, höchstens aber 90 Tage innerhalb eines rollierenden 180-Tage-Zeitraums über alle Schengen-Länder zusammen. Der Schengen-Rechner von VisaStay zählt das automatisch mit, damit du nie den Überblick verlierst."
+        },
+        {
+          "q": "Brauche ich ein Visum für Thailand, Bali, Mexiko oder Japan?",
+          "a": "Das hängt von deinem Pass ab, und die Regeln ändern sich oft. Öffne VisaStay, wähle deinen Pass und das Reiseziel, und du siehst die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer."
+        },
+        {
+          "q": "Was ist der Unterschied zwischen visumfrei, Visum bei Ankunft, eVisum, ETA und Visumpflicht?",
+          "a": "Visumfrei – kein Visum und keine Voranmeldung nötig, nur dein Reisepass.\n\nVisum bei Ankunft – kein Visum im Voraus, aber du zahlst an der Grenze und bekommst einen Stempel oder Aufkleber.\n\nETA (elektronische Reisegenehmigung) – kein Visum, aber du registrierst dich vor der Reise online; schnell, günstig, für mehrere Reisen über 1–2 Jahre gültig.\n\neVisum – ein vollwertiges Visum, das vor dem Flug online beantragt und genehmigt wird.\n\nVisum erforderlich – persönlich bei einer Botschaft oder einem Konsulat vor der Reise beantragen."
+        },
+        {
+          "q": "Was ist eine ETA und welche Länder verlangen sie?",
+          "a": "Eine elektronische Reisegenehmigung (ETA) ist eine vorab erteilte Genehmigung, die elektronisch mit deinem Pass verknüpft ist – kein Stempel, kein Aufkleber, nur ein Datenbankeintrag. Länder mit ETA sind u. a. Australien (ETA/eVisitor), Kanada (eTA), das Vereinigte Königreich (UK ETA), Israel (ETA) und Neuseeland (NZeTA). VisaStay zeigt an, wenn dein Reiseziel eine verlangt."
+        },
+        {
+          "q": "In welche Länder kann ich mit meinem Pass visumfrei reisen?",
+          "a": "Das hängt von den aktuellen Visumabkommen deines Passes ab, die sich regelmäßig ändern. Gib deinen Pass einmal bei der Einrichtung an, und VisaStay zeigt Einreiseart und Aufenthaltsdauer für alle 157 Reiseziele – ohne Land für Land nachzuschlagen."
+        }
+      ]
+    },
+    {
+      "title": "Schengen-Regel 90/180",
+      "items": [
+        {
+          "q": "Was ist die Schengen-Regel 90/180?",
+          "a": "Die meisten Inhaber von Nicht-EU-Pässen dürfen innerhalb eines rollierenden 180-Tage-Zeitraums höchstens 90 Tage im Schengen-Raum verbringen – über alle Schengen-Länder zusammen, nicht pro Land. Der Schengen-Rechner von VisaStay verfolgt deine Gesamtsumme und warnt dich, wenn du dich dem Limit näherst oder es überschreitest."
+        },
+        {
+          "q": "Für welche Pässe gilt die Schengen-Regel?",
+          "a": "Für die meisten Nicht-EU/EWR-Pässe. Inhaber von Pässen der EU, des EWR und der Schweiz unterliegen der 90/180-Grenze nicht. VisaStay wendet die Regel automatisch je nach Passland an."
+        },
+        {
+          "q": "Wie funktioniert der Schengen-Rechner von VisaStay?",
+          "a": "Er zählt jeden Tag, den du in einem Schengen-Land verbracht hast, über einen rollierenden 180-Tage-Zeitraum zusammen – über alle Reisen hinweg – und warnt dich, bevor du die 90-Tage-Grenze überschreitest. Kein manuelles Zählen, keine Tabellen."
+        }
+      ]
+    },
+    {
+      "title": "Digitale Nomaden und Langzeitreisen",
+      "items": [
+        {
+          "q": "Wie vermeiden digitale Nomaden das Überziehen eines Visums?",
+          "a": "Erfasse jede Reise in VisaStay und lass den Countdown rechnen. Aktiviere Push- und E-Mail-Hinweise, bevor dein Visum, deine ETA oder dein Schengen-Zeitraum abläuft – und bevor du die 183-Tage-Schwelle für die Steueransässigkeit überschreitest."
+        },
+        {
+          "q": "Was ist ein „Visa Run“ und hilft VisaStay bei der Planung?",
+          "a": "Ein „Visa Run“ ist eine kurze Aus- und Wiedereinreise, um den erlaubten Aufenthalt neu zu starten oder zu verlängern. VisaStay zeigt dir genau, wie viele Tage dir bleiben, damit du weißt, wann er nötig ist, und du kannst die Rückreise im Voraus planen."
+        },
+        {
+          "q": "Was ist die 183-Tage-Regel für die Steueransässigkeit?",
+          "a": "183 Tage sind eine übliche Schwelle, mit der viele Länder die Steueransässigkeit bestimmen, auch wenn die Regeln je nach Land variieren. Die Ansicht Verlauf → Steuerjahr in VisaStay zählt die Tage pro Land und markiert eine mögliche Überschreitung. Das ist nur eine allgemeine Orientierung, keine Steuerberatung – wende dich für deine Situation an eine qualifizierte Steuerberatung."
+        }
+      ]
+    },
+    {
+      "title": "Abo und Preise",
+      "items": [
+        {
+          "q": "Was ist VisaStay Pro?",
+          "a": "Pro schaltet unbegrenzte Reisen (aktiv und geplant), automatische Schengen-Warnungen, E-Mail-Benachrichtigungen, den vollständigen Reiseverlauf, die Aufschlüsselung der Steueransässigkeit und den CSV-Export frei. Den vollständigen Vergleich findest du auf dem Upgrade-Bildschirm."
+        },
+        {
+          "q": "Was kostet Pro?",
+          "a": "Monatlich: 5,99 $/Monat\nJährlich: 39,99 $/Jahr (44 % sparen)\nGründer-Pass: 89,99 $ einmalig, lebenslanger Zugang inklusive künftiger Updates."
+        },
+        {
+          "q": "Was ist der Gründer-Pass?",
+          "a": "Ein einmaliger Kauf für lebenslangen Pro-Zugang – nie ein wiederkehrendes Abo. Nur für kurze Zeit erhältlich."
+        },
+        {
+          "q": "Gibt es eine kostenlose Testphase?",
+          "a": "Ja. Neue Nutzer erhalten eine 14-tägige Pro-Testphase ohne Kreditkarte – automatisch angeboten, wenn du zum ersten Mal eine Pro-Funktion ausprobierst, oder manuell über den Upgrade-Bildschirm startbar."
+        },
+        {
+          "q": "Wie stelle ich einen Kauf nach der Neuinstallation wieder her?",
+          "a": "Gehe zu Profil → Käufe wiederherstellen. Damit wird dein bestehender Kauf wieder mit deinem Konto verknüpft."
+        },
+        {
+          "q": "Wie kündige ich mein Abo?",
+          "a": "Abos werden über den App-Store deines Geräts verwaltet. Öffne dort die Konto- oder Abo-Einstellungen und kündige von dort aus. VisaStay kann Abos nicht direkt kündigen."
+        }
+      ]
+    },
+    {
+      "title": "Datenschutz und Daten",
+      "items": [
+        {
+          "q": "Welche Daten speichert VisaStay?",
+          "a": "Deine E-Mail-Adresse, dein Passland und die Reisen, die du hinzufügst. Es werden keine Standortdaten erhoben. Es werden keine Daten an Dritte verkauft."
+        },
+        {
+          "q": "Wo werden meine Daten gespeichert?",
+          "a": "Sicher bei Supabase (PostgreSQL), gehostet in den USA auf AWS-Infrastruktur."
+        },
+        {
+          "q": "Wie beantrage ich die Löschung meiner Daten?",
+          "a": "Gehe zu Profil → Konto löschen oder schreibe direkt an privacy@headfirstservices.com. Wir löschen dein Konto und alle zugehörigen Daten innerhalb von 7 Tagen."
+        }
+      ]
+    },
+    {
+      "title": "Visa-Kombinationen nach Reisepass",
+      "items": [
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Australien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Australien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada und Neuseeland. Öffne VisaStay, stelle Australien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Österreich“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Österreich für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Österreich als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Belgien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Belgien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Belgien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Brasilien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Brasilien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Brasilien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Kanada“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Kanada für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Australien und Neuseeland. Öffne VisaStay, stelle Kanada als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „China“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von China für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle China als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Frankreich“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Frankreich für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Frankreich als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Deutschland“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Deutschland für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Deutschland als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Indien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Indien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Indien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Indonesien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Indonesien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Indonesien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Italien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Italien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Italien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Japan“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Japan für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Japan als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Malaysia“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Malaysia für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Malaysia als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Mexiko“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Mexiko für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Mexiko als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Niederlande“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Niederlande für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Niederlande als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Neuseeland“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Neuseeland für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada und Australien. Öffne VisaStay, stelle Neuseeland als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Norwegen“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Norwegen für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Norwegen als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Philippinen“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Philippinen für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Philippinen als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Polen“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Polen für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Polen als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Portugal“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Portugal für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Portugal als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Singapur“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Singapur für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Singapur als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Südafrika“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Südafrika für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Südafrika als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Südkorea“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Südkorea für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Südkorea als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Spanien“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Spanien für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Spanien als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Schweden“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Schweden für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Schweden als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Schweiz“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Schweiz für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Schweiz als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Thailand“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Thailand für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Thailand als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Tansania“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Tansania für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Tansania als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Vereinigte Arabische Emirate“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Vereinigte Arabische Emirate für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Vereinigte Arabische Emirate als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Vereinigtes Königreich“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Vereinigtes Königreich für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Vereinigtes Königreich als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Vereinigte Staaten“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Vereinigte Staaten für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Vietnam, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Vereinigte Staaten als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        },
+        {
+          "q": "Welche Pass- und Visa-Kombinationen deckt ihr für den Pass „Vietnam“ ab?",
+          "a": "VisaStay deckt Inhaber eines Passes von Vietnam für alle 157 unterstützten Reiseziele ab, darunter die meistgesuchten Kombinationen: Thailand, Indonesien, Philippinen, Malaysia, Singapur, Japan, Südkorea, Indien, Sri Lanka, Kambodscha, Vereinigte Arabische Emirate, Türkei, Georgien, Portugal, Spanien, Frankreich, Italien, Griechenland, Deutschland, Niederlande, Vereinigtes Königreich, Kroatien, Albanien, Tschechien, Marokko, Südafrika, Kenia, Mexiko, Costa Rica, Panama, Kolumbien, Brasilien, Argentinien, Peru, Vereinigte Staaten, Kanada, Australien und Neuseeland. Öffne VisaStay, stelle Vietnam als Pass ein und wähle ein beliebiges Reiseziel, um die genaue Einreiseart (visumfrei, Visum bei Ankunft, eVisum, ETA oder Visum erforderlich) und die maximale Aufenthaltsdauer zu sehen."
+        }
+      ]
+    }
+  ]
+}
