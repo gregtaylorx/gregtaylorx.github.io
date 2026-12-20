@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Delete Your Account — HeadFirst Services</title>
+  <title>Delete Your Account — Head First Services LLC</title>
   <meta name="description" content="Delete your VisaStay, ZoneLink or TripGear account and its data. Choose the apps, then delete in the app or send one email request." />
   <link rel="canonical" href="https://privacy.headfirstservices.com/delete-account.html" />
   <style>
@@ -58,7 +58,7 @@
 </head>
 <body>
   <h1 id="page-title">Delete Your Account</h1>
-  <p class="lede">HeadFirst Services apps each have their own separate account. Deleting one never affects the others — choose every app you want removed.</p>
+  <p class="lede">Head First Services LLC apps each have their own separate account. Deleting one never affects the others — choose every app you want removed.</p>
 
   <form id="delete-form" onsubmit="return false;">
     <fieldset>
@@ -141,7 +141,7 @@
         noneSel.classList.toggle('hidden', sel.length > 0);
         var names = sel.map(function (a) { return NAMES[a]; });
         title.textContent = names.length === 1 ? 'Delete Your ' + names[0] + ' Account' : 'Delete Your Account';
-        document.title = title.textContent + ' — HeadFirst Services';
+        document.title = title.textContent + ' — Head First Services LLC';
         if (!names.length) {
           btn.setAttribute('aria-disabled', 'true');
           btn.href = 'mailto:privacy@headfirstservices.com';
